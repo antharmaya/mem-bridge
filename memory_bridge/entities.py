@@ -102,7 +102,7 @@ _PATH_NOISE = {"", "home", "users", "desktop", "downloads", "documents", "projec
 def clean_project_name(project: str) -> str:
     """Turn an encoded project path into a readable name.
 
-    Claude Code encodes project dirs as '-home-user-Desktop-bolting-photoselect'.
+    Claude Code encodes project dirs as '-home-user-Desktop-projects-photoselect'.
     Strip the home/desktop noise and keep the meaningful tail.
     """
     raw = str(project).strip()

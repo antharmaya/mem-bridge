@@ -1188,12 +1188,12 @@ class TestBrainGraph:
         from memory_bridge.entities import extract_entities, clean_project_name
         ents = dict((d.lower(), k) for d, k in extract_entities(
             "We will deploy PhotoSelect on Cloudflare with Postgres and Redis",
-            project="-home-driftr-Desktop-bolting-photoselect"))
+            project="-home-user-Desktop-projects-photoselect"))
         assert ents.get("cloudflare") == "tech"
         assert ents.get("postgres") == "tech"
         assert ents.get("photoselect") == "product"
         # encoded project path is cleaned to a readable name
-        assert clean_project_name("-home-driftr-Desktop-bolting-photoselect").endswith("photoselect")
+        assert clean_project_name("-home-user-Desktop-projects-photoselect").endswith("photoselect")
 
     def test_graph_build_and_associative_recall(self, index):
         from memory_bridge.entities import extract_entities
